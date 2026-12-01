@@ -1,4 +1,6 @@
 import { StyleSheet, View } from "react-native";
+import Logout from "../components/Logout";
+import NavBar from "../components/NavBar";
 import Option from "../components/Option";
 import Profile from "../components/Profile";
 import SettingsCard from "../components/Settings";
@@ -14,6 +16,8 @@ export default function HomeScreen() {
         <Option icon="star-outline" text="Rate us" />
         <Option icon="arrow-up-circle" text="New Version" />
       </View>
+      <Logout />
+      <NavBar />
     </View>
   );
 }
